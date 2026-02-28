@@ -14,6 +14,7 @@ function App()
   
   return(
     <div>
+      <h1>parthi</h1>
       <Par test={arrobj} text={arr}/>
     </div>
   );
