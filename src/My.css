@@ -1,0 +1,61 @@
+
+.log{
+    border:1px solid aqua;
+    border-radius: 10px;
+    width: 30%;
+    height: 40vh;
+    background-image:url(dow.jpg) ;
+}
+.forget{
+    font-size:12px;
+    color: black;
+    text-decoration: none;
+}
+h2{
+    color: aqua;
+}
+.forget:hover{
+    color: gold;
+    text-decoration: underline;
+    cursor: cell;
+    font-size: larger;
+}
+input{
+    background-image: url(dow.jpg);
+    border-radius: 5px;
+}
+::placeholder{
+    color: black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+button{
+    color: azure;
+    width: 20%;
+    background-color:black;
+    border-radius: 15px;
+}
+button:hover{
+    background-color: black;
+}
+.all{
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    height: 100vh;
+    background-image: url(dow.jpg);
+    background-size: 1600px;
+}
+h1{
+    color: navy; /* or #000080 */;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+p{
+    color:white;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+h2{
+    font-family: 'Courier New', Courier, monospace;
+}
+h4{
+    color:aqua ;
+}
